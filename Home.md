@@ -1,10 +1,12 @@
 # Courageous-Developer-Server API Sheet
 
-- Auth
+- Account
   - [로그인](로그인)
-  - [회원 가입](회원가입)
-  - [비밀번호 찾기](비밀번호찾기)
-  - [이메일 중복 확인](이메일중복확인)
+  - [Refresh 검증](Refresh 검증)
+  - [Access Token 생성](Access Token 생성)
+  - [로그아웃](로그아웃)
+  - [닉네임 중복](닉네임중복)
+  - [회원가입](회원가입)
 
 - Store
   - [가게 리스트](가게리스트)
